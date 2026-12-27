@@ -87,7 +87,7 @@ pipeline {
                     if docker run -d \
                         --name ${CONTAINER_NAME} \
                         --restart unless-stopped \
-                        -p 8019:80 \
+                        -p 80:80 \
                         ${IMAGE_NAME}:${BUILD_NUMBER}; then
 
                         sleep 5
