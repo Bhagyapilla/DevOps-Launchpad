@@ -11,7 +11,7 @@ pipeline {
         CONTAINER_NAME   = 'aws-website-container'
         TEST_CONTAINER   = 'aws-website-test'
         BACKUP_CONTAINER = 'aws-website-backup'
-        EMAIL_TO         = 'bhagyalakshmip1212@gmail.com'
+        EMAIL_TO         = 'bhagyapilla7272@gmail.com'
     }
 
     stages {
